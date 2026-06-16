@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leidiane Santos Consultoria & Assessoria</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:#fff;
+    line-height:1.6;
+}
+
+header{
+    background:#000;
+    border-bottom:2px solid #D4AF37;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+    color:#D4AF37;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#D4AF37;
+}
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,.8), rgba(0,0,0,.8)),
+    url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:900px;
+    margin:auto;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    background:#D4AF37;
+    color:#000;
+    padding:15px 30px;
+    text-decoration:none;
+    font-weight:700;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    color:#D4AF37;
+    margin-bottom:50px;
+    font-size:2rem;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:40px;
+    align-items:center;
+}
+
+.profile{
+    width:100%;
+    max-width:300px;
+    height:300px;
+    border:3px solid #D4AF37;
+    border-radius:50%;
+    margin:auto;
+    background:#1c1c1c;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:80px;
+    color:#D4AF37;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#141414;
+    border:1px solid #D4AF37;
+    padding:25px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+.plans{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.plan{
+    background:#141414;
+    border:2px solid #D4AF37;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.plan h3{
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:30px;
+    border-top:2px solid #D4AF37;
+}
+
+.gold{
+    color:#D4AF37;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">LS Consultoria</div>
+
+<ul>
+<li><a href="#inicio">Início</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#planos">Planos</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="inicio">
+<div class="container">
+<div class="hero-content">
+<h1>Leidiane Santos Consultoria & Assessoria</h1>
+
+<p>
+Especialista em Licitações Públicas, Gestão Documental,
+Cadastros de Fornecedores e Acompanhamento de Pregões Eletrônicos.
+</p>
+
+<a href="https://wa.me/5535998982881" class="btn">
+Solicitar Orçamento
+</a>
+
+</div>
+</div>
+</section>
+
+<section id="sobre">
+<div class="container">
+
+<h2 class="section-title">Sobre Mim</h2>
+
+<div class="about">
+
+<div class="profile">
+LS
+</div>
+
+<div>
+
+<p>
+Meu nome é <span class="gold">Leidiane Santos</span> e atuo na área de
+licitações públicas, auxiliando empresas em todas as etapas
+necessárias para participação em certames.
+</p>
+
+<br>
+
+<p>
+Ofereço suporte completo em análise de editais,
+cadastros, SICAF, CRC, renovação documental,
+pesquisa de oportunidades e acompanhamento
+de pregões eletrônicos.
+</p>
+
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="servicos">
+
+<div class="container">
+
+<h2 class="section-title">Serviços</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Gestão Documental</h3>
+<p>Controle de certidões, vencimentos e documentação obrigatória.</p>
+</div>
+
+<div class="card">
+<h3>SICAF</h3>
+<p>Cadastro, atualização e regularização completa.</p>
+</div>
+
+<div class="card">
+<h3>Cadastros Públicos</h3>
+<p>Portais estaduais, municipais e federais.</p>
+</div>
+
+<div class="card">
+<h3>Pesquisa de Oportunidades</h3>
+<p>Monitoramento de editais compatíveis com sua empresa.</p>
+</div>
+
+<div class="card">
+<h3>Pregões Eletrônicos</h3>
+<p>Participação e acompanhamento das sessões.</p>
+</div>
+
+<div class="card">
+<h3>Recursos e Impugnações</h3>
+<p>Elaboração de peças administrativas e defesa técnica.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="planos">
+
+<div class="container">
+
+<h2 class="section-title">Planos de Atendimento</h2>
+
+<div class="plans">
+
+<div class="plan">
+<h3>Básico</h3>
+<p>Gestão documental mensal</p>
+<br>
+<p>A partir de R$ 100/mês</p>
+</div>
+
+<div class="plan">
+<h3>Intermediário</h3>
+<p>Documentação + Cadastros</p>
+<br>
+<p>Valor sob consulta</p>
+</div>
+
+<div class="plan">
+<h3>Completo</h3>
+<p>Assessoria integral em licitações</p>
+<br>
+<p>Valor sob consulta</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<div class="container">
+
+<h2 class="section-title">Contato</h2>
+
+<div class="contact">
+
+<p><strong>WhatsApp:</strong> (35) 99898-2881</p>
+
+<p><strong>E-mail:</strong> contato@leidianesantos.com.br</p>
+
+<p><strong>Cidade:</strong> Santa Rita do Sapucaí - MG</p>
+
+<br>
+
+<a href="https://wa.me/5535998982881" class="btn">
+Falar pelo WhatsApp
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>
+© 2026 Leidiane Santos Consultoria & Assessoria
+</p>
+</footer>
+
+</body>
+</html>
